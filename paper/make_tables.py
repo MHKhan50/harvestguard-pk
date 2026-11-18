@@ -118,13 +118,13 @@ def main() -> None:
     import matplotlib.pyplot as plt
     OUT_F.mkdir(parents=True, exist_ok=True)
     years = [r["target_year"] for r in shift["coverage_by_year"]]
-    series = [("fixed", shift, "#8a94a8", "-"), ("rolling4", shift, "#2b5ce6", "-"),
-              ("aci_g0.5", shift, "#c48a2a", ":")]
+    series = [("fixed", shift, "#5FA65A", "-"), ("rolling4", shift, "#1F4E9C", "-"),
+              ("aci_g0.5", shift, "#E3A800", ":")]
     fig, ax = plt.subplots(figsize=(6.2, 3.9))
     for m, _, c, ls in series:
         ax.plot(years, [r[m]["coverage"] for r in shift["coverage_by_year"]], ls, marker="o", color=c, label=LABEL[m].replace("$", "").replace("\\gamma", "gamma"))
-    ax.plot(years, [r["mondrian_rolling4"] for r in diag["mondrian"]["by_year"]], "--", marker="s", color="#0f1932", label="By province, rolling 4 years")
-    ax.axhline(0.9, color="#b33", lw=1, ls="--", label="Nominal 0.90")
+    ax.plot(years, [r["mondrian_rolling4"] for r in diag["mondrian"]["by_year"]], "--", marker="s", color="#0F2A5C", label="By province, rolling 4 years")
+    ax.axhline(0.9, color="#C8102E", lw=1, ls="--", label="Nominal 0.90")
     ax.set_xticks(years)
     ax.set_xticklabels([FY[y].replace("--", "-") for y in years])
     ax.set_ylabel("Test coverage")

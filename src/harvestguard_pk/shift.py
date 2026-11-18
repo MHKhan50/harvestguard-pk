@@ -271,13 +271,13 @@ def _plot(per_year: Sequence[Dict[str, object]], nominal: float, path: Path) -> 
     except ImportError:
         print("matplotlib not installed; skipping the figure")
         return
-    colours = {"fixed": "#8a94a8", "rolling4": "#2b5ce6", "expanding": "#7aa0f0", "refit_rolling4": "#0f1932",
-               "aci_g0.1": "#c48a2a", "aci_g0.5": "#e0b04a"}
+    colours = {"fixed": "#8a94a8", "rolling4": "#1F4E9C", "expanding": "#7A9BD1", "refit_rolling4": "#0f1932",
+               "aci_g0.1": "#E3A800", "aci_g0.5": "#5FA65A"}
     years = [int(r["target_year"]) for r in per_year]
     fig, ax = plt.subplots(figsize=(8, 4.2))
     for m in METHODS:
         ax.plot(years, [r[m]["coverage"] for r in per_year], marker="o", color=colours.get(m), label=m)  # type: ignore[index]
-    ax.axhline(nominal, color="#b33", linestyle="--", linewidth=1, label="nominal {:.0%}".format(nominal))
+    ax.axhline(nominal, color="#C8102E", linestyle="--", linewidth=1, label="nominal {:.0%}".format(nominal))
     ax.set_xticks(years)
     ax.set_xticklabels(["{}-{:02d}".format(y, (y + 1) % 100) for y in years])
     ax.set_ylabel("Share of test yields inside the interval")
