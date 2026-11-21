@@ -107,4 +107,17 @@ The model estimates district–crop yield from historical statistical panels. It
 
 ## Citation
 
+```bibtex
+@misc{hussain2026harvest,
+  author    = {Hussain, Muzammal},
+  title     = {{When 90% Means 75%: Conformal Crop Yield Intervals for Pakistan’s Districts under Temporal Shift}},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24138899},
+  url       = {https://doi.org/10.5281/zenodo.24138899}
+}
+```
+
+Software (code, notebooks, results): [doi:10.5281/zenodo.24138382](https://doi.org/10.5281/zenodo.24138382).
+
 Paper (preprint): Hussain, M. (2026). *When 90% Means 75%: Conformal Crop Yield Intervals for Pakistan's Districts under Temporal Shift*. Zenodo. https://doi.org/10.5281/zenodo.24138899. Software release v0.3.1 is archived on Zenodo: https://doi.org/10.5281/zenodo.24138382. See `CITATION.cff`. Cite PBS as the original statistical source and the Data Darbar extract as the machine-readable packaging when using that extract. Cite the specific release and retrieval date in any resulting paper or dataset card.
