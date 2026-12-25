@@ -1,5 +1,7 @@
 # HarvestGuard-PK
 
+[![tests](https://github.com/MHKhan50/harvestguard-pk/actions/workflows/tests.yml/badge.svg)](https://github.com/MHKhan50/harvestguard-pk/actions/workflows/tests.yml)
+
 **Leakage-safe district-crop yield shock forecasting and uncertainty benchmark for Pakistan**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24138382.svg)](https://doi.org/10.5281/zenodo.24138382)
